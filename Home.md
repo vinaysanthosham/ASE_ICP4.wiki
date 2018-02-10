@@ -43,6 +43,8 @@ This Inclass Assignment is to build an Android Application with login and transl
                 "lang="+ srcLang +"-"+ desLang+"&[format=plain]&[options=1]&[callback=set]";//The API service URL
         final String response1 = "";`
 
+**Application Screenshots:**
+
 3. The following screenshot contains login Page with Username, Password as text fields and Login as button.
 
 ![](https://github.com/vinaysanthosham/ASE_ICP4/blob/master/Documentation/Login%20Page.png) 
